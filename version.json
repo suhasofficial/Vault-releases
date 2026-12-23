@@ -1,0 +1,8 @@
+{
+  "versionCode": 11,
+  "versionName": "1.5.3",
+  "apkUrl": "https://github.com/suhasofficial/Vault-releases/releases/download/v1.5.3/Vault.apk",
+  "sizeBytes": 45678912,
+  "sha256": "REPLACE_WITH_64_CHARACTER_SHA256_HASH",
+  "releaseNotes": "## What's new\n- Improved widgets\n- Faster startup\n- Bug fixes"
+}
