@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "1.5.3",
-  "apkUrl": "https://github.com/suhasofficial/Vault-releases/releases/download/v1.5.3/Vault.apk",
-  "sizeBytes": 45678912,
-  "sha256": "REPLACE_WITH_64_CHARACTER_SHA256_HASH",
-  "releaseNotes": "## What's new\n- Improved widgets\n- Faster startup\n- Bug fixes"
+  "versionCode": 10,
+  "versionName": "1.5.2",
+  "apkUrl": "https://github.com/suhasofficial/Vault-releases/releases/download/v1.5.2/app-release.apk",
+  "sizeBytes": 99071660,
+  "sha256": "e3df8580b9b15f05f98d4685003fb55ae1046cd3a9f09be5b5b85570a40c55a3",
+  "releaseNotes": "## Vault v1.5.2\n\n### What's New\n- **Adaptive Home Screen Widgets:** Updated the **Quick Actions**, **Streak**, and **Overview** widgets to use Android size-mapped layouts (`RemoteViews` size buckets), so launchers pick the best fit even when reported widget heights are understated.\n- **Improved Quick Action Labels:** Disabled XML auto-sizing on Expense, Income, and Transfer widget labels and applied stable sizing (`15sp` on wide layouts, `13sp` on compact layouts) to prevent text from shrinking awkwardly.\n- **Better Overview Chart Scaling:** Switched the Overview panel chart to `fitCenter` scaling to keep proportions crisp across different widget dimensions.\n\n### Under the Hood\n- **OTA Release Hosting:** Updates are now delivered via the dedicated `Vault-releases` repository with SHA-256 verification.\n- **Testing:** Added host-side size-map selection tests and refreshed widget preview layouts across dark and light themes.\n\n### Install / Update Notes\n- Download `vault-release.apk` below and install over your existing Vault build (signed with the same release key).\n"
 }
