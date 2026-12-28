@@ -1,0 +1,34 @@
+Vault Personal Use License
+Copyright (c) 2026 Suhas Kuthnikar. All rights reserved.
+
+1. Scope
+This license applies to Vault Android releases distributed with this license
+and to the accompanying original documentation, screenshots and artwork.
+It does not change permissions granted for earlier versions.
+
+2. Personal use
+Suhas Kuthnikar grants you a free, non-exclusive, non-transferable license
+to download, install and run Vault on devices you own or control for your
+personal, non-commercial use. You may keep private backup copies and
+install official updates.
+
+3. Sharing and restrictions
+You may share the official download link freely:
+https://github.com/suhasofficial/Vault-releases/releases
+
+Without prior written permission, you may not redistribute, rehost, mirror,
+repackage, publish, sell, rent, sublicense or commercially exploit Vault or
+its accompanying materials. You may not distribute modified copies or
+remove copyright notices.
+
+4. Your data and other rights
+Your personal financial records, exports and backups of your data remain
+yours. These restrictions do not apply to them. Third-party components
+remain subject to their respective licenses. Nothing in this license
+limits rights that applicable law does not allow you to waive.
+
+5. Warranty and liability
+To the extent permitted by applicable law, Vault is provided "as is",
+without warranty of any kind. The author is not liable for loss of data
+or other damages arising from use of Vault to the extent that liability
+may lawfully be excluded. Keep independent backups of important records.
